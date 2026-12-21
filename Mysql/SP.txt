@@ -1,0 +1,12 @@
+1. What is a Stored Procedure?
+A Stored Procedure is a collection of SQL statements stored inside a database that can be executed whenever required using the CALL command.
+
+
+2. Why do we use Stored Procedures?
+- Code reusability---------------------------------------------: we can save and we re use , when ever its required ....!
+- Reduced repetition of SQL queries----------------------------: since its already saved no need to write again and again 
+- Reduced network round trips
+- Centralized database business logic
+- Improved access control
+- Easy maintenance						: write once run when ever we need 
+- Execution of multiple SQL statements together			: we can execute multiple SP at a time 

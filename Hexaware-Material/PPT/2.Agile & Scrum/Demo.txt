@@ -1,0 +1,17 @@
+SDLC: 
+		ThaneshTechAcademy
+Tarani - manager/ lead / dev / test
+
+
+Rudresh : product Owner 
+
+
+Team : Product Owner 
+	Dev , tester, Devops , Lead ,
+	Scrum master, Project manger
+   
+	1 )
+	2 )
+	3 )
+	4 )	
+	5 )

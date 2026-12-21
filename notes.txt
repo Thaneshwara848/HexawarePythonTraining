@@ -1,0 +1,103 @@
+SDLC ....! 
+	1 ) Req Aa
+	2 ) Designing
+	3 ) Dev
+	4 ) testing 
+	5 ) Maint 
+
+Dev : 
+		Some of the methodologies 
+				
+
+		10 
+
+
+			TN1 : Login  	: Thanesh
+									
+							Login : Frontend (html, css , JS ----> Python-----MySQL )
+							login work 		
+							Each task will be measured By Story Points / efforts 
+							1 Story point = 8 hours / one day 
+							2 SP : Flow 
+							diff task : LEad / manager / exp : 
+
+
+			TN2 : Signup 
+			TN3 : Home 
+			TN4 : xyz....!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Scrum terminologies : 
+	1 ) Who Does what ?  and his roles 	
+		Product Owner : 	
+		Scrum master  : 	
+		Developer     : 
+		tester	      :	 
+	2 ) What the team work With 
+		product backlog 
+		Sprint backlog 
+	3 ) What happen during the Sprint 
+			Sprint 
+			Spring planning 
+			Daily Scrum 
+			Sprint Review 
+			Sprint Retrosptcitve 
+			Spring Backlog
+---------------------------------------------------------------------------------
+Agile Terms : 
+		1 ) Iteration 
+		2 ) user Story , and story point : how they will analy the story ppint 
+		3 ) Accesptence Criteria  : Defination of Done
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
