@@ -1,0 +1,4 @@
+Create a Employee table 
+add 10 records 
+select * from employee ; 
+
