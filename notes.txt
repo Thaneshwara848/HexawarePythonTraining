@@ -76,6 +76,56 @@ Agile Terms :
 
 
 
+Normalization : 
+		it is the Process of Organizing the data into Multiple Related table   to 
+					reduce data Redundancy , 
+					improve the data integrity 
+
+
+		instead to stringing all the information in a single table 
+		we div into smaller table and establish the relation using the PK and FK 
+
+
+
+
+
+
+	Why ? 
+			to avoid the Duplicate data 
+			to Reduce the unnecessary data Storage 
+			to maintain the Data Consistencies
+			to Avoid the Insert/ Delete / update anomalies 
+			to improve data Integratiry  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
